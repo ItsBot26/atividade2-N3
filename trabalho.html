@@ -1,0 +1,442 @@
+!DOCTYPE html
+html lang=pt-BR class=scroll-smooth
+head
+    meta charset=UTF-8
+    meta name=viewport content=width=device-width, initial-scale=1.0
+    titleInovatitle
+    !-- Tailwind CSS CDN --
+    script src=httpscdn.tailwindcss.comscript
+    !-- Google Fonts --
+    link rel=preconnect href=httpsfonts.googleapis.com
+    link rel=preconnect href=httpsfonts.gstatic.com crossorigin
+    link href=httpsfonts.googleapis.comcss2family=Interwght@300;400;600;700&display=swap rel=stylesheet
+    !-- Font Awesome Icons --
+    link rel=stylesheet href=httpscdnjs.cloudflare.comajaxlibsfont-awesome6.4.0cssall.min.css
+    link rel=stylesheet href=style.css
+head
+body class=bg-gray-50 text-gray-800 font-['Inter']
+
+    !-- HEADER & NAVBAR --
+    header class=bg-white95 backdrop-blur-md shadow-sm fixed top-0 left-0 w-full z-50 transition-all duration-300
+        div class=max-w-7xl mx-auto px-4 smpx-6 lgpx-8 h-20 flex items-center justify-between
+            !-- Logo e Nome --
+            div class=flex items-center space-x-3
+                div class=bg-blue-600 text-white p-2 rounded-lg
+                    i class=fa-solid fa-layer-group text-xli
+                div
+                span class=text-xl font-bold tracking-tight text-gray-900Inovaspan class=text-blue-600Techspanspan
+            div
+
+            !-- Menu Desktop --
+            nav class=hidden mdflex space-x-8 text-sm font-medium
+                a href=#home class=text-blue-600 hovertext-blue-700 transitionHomea
+                a href=#sobre class=text-gray-600 hovertext-blue-600 transitionSobrea
+                a href=#servicos class=text-gray-600 hovertext-blue-600 transitionServiçosa
+                a href=#portfolio class=text-gray-600 hovertext-blue-600 transitionPortfólioa
+                a href=#galeria class=text-gray-600 hovertext-blue-600 transitionGaleriaa
+                a href=#faq class=text-gray-600 hovertext-blue-600 transitionFAQa
+                a href=#blog class=text-gray-600 hovertext-blue-600 transitionBloga
+            nav
+
+            !-- Botão de Contato Desktop --
+            div class=hidden mdblock
+                a href=#contato class=bg-blue-600 hoverbg-blue-700 text-white px-5 py-2.5 rounded-lg font-medium text-sm transition shadow-sm shadow-blue-200
+                    Fale Conosco
+                a
+            div
+
+            !-- Botão Menu Mobile --
+            button id=menu-btn class=mdhidden text-gray-600 focusoutline-none
+                i class=fa-solid fa-bars text-2xli
+            button
+        div
+
+        !-- Menu Mobile Dropdown --
+        div id=mobile-menu class=hidden mdhidden bg-white border-t border-gray-100 px-4 pt-2 pb-6 space-y-3 shadow-lg
+            a href=#home class=block text-gray-600 py-2Homea
+            a href=#sobre class=block text-gray-600 py-2Sobrea
+            a href=#servicos class=block text-gray-600 py-2Serviçosa
+            a href=#portfolio class=block text-gray-600 py-2Portfólioa
+            a href=#galeria class=block text-gray-600 py-2Galeriaa
+            a href=#faq class=block text-gray-600 py-2FAQa
+            a href=#blog class=block text-gray-600 py-2Bloga
+            a href=#contato class=block bg-blue-600 text-white text-center py-2.5 rounded-lgFale Conoscoa
+        div
+    header
+
+    !-- HERO SECTION --
+    section id=home class=pt-32 pb-20 mdpt-44 mdpb-32 bg-gradient-to-b from-blue-50 via-white to-white
+        div class=max-w-7xl mx-auto px-4 smpx-6 lgpx-8 grid mdgrid-cols-2 gap-12 items-center
+            div class=space-y-6 text-center mdtext-left
+                span class=inline-block bg-blue-100 text-blue-700 text-xs font-semibold uppercase tracking-wider px-3 py-1 rounded-fullTransformação Digitalspan
+                h1 class=text-4xl mdtext-5xl lgtext-6xl font-bold tracking-tight text-gray-900 leading-tight
+                    Inovação que impulsiona o seu negócio.
+                h1
+                p class=text-lg text-gray-600 max-w-lg mx-auto mdmx-0
+                    Criamos soluções digitais personalizadas, desde sistemas robustos até designs inovadores para destacar sua marca no mercado atual.
+                p
+                div class=pt-4 flex flex-col smflex-row justify-center mdjustify-start gap-4
+                    a href=#servicos class=bg-blue-600 hoverbg-blue-700 text-white px-8 py-3.5 rounded-lg font-semibold shadow-md transition text-centerComeçar Agoraa
+                    a href=#sobre class=bg-white hoverbg-gray-50 text-gray-700 border border-gray-300 px-8 py-3.5 rounded-lg font-semibold transition text-centerSaiba Maisa
+                div
+            div
+            div class=relative
+                img src=httpsimages.unsplash.comphoto-1460925895917-afdab827c52fauto=format&fit=crop&w=800&q=80 alt=Dashboard de tecnologia class=rounded-2xl shadow-2xl w-full object-cover h-[400px]
+            div
+        div
+    section
+
+    !-- NÚMEROS DA EMPRESA (OPCIONAL) --
+    section class=py-12 bg-blue-600 text-white
+        div class=max-w-7xl mx-auto px-4 grid grid-cols-2 mdgrid-cols-4 gap-8 text-center
+            div
+                p class=text-4xl font-bold10+p
+                p class=text-blue-100 text-sm mt-1Anos de Experiênciap
+            div
+            div
+                p class=text-4xl font-bold500+p
+                p class=text-blue-100 text-sm mt-1Clientes Atendidosp
+            div
+            div
+                p class=text-4xl font-bold1.2kp
+                p class=text-blue-100 text-sm mt-1Projetos Entreguesp
+            div
+            div
+                p class=text-4xl font-bold99%p
+                p class=text-blue-100 text-sm mt-1Satisfação Garantidap
+            div
+        div
+    section
+
+    !-- SOBRE A EMPRESA --
+    section id=sobre class=py-20 bg-white
+        div class=max-w-7xl mx-auto px-4 smpx-6 lgpx-8
+            div class=grid mdgrid-cols-2 gap-12 items-center mb-16
+                div
+                    h2 class=text-3xl font-bold text-gray-900 mb-4Nossa Históriah2
+                    p class=text-gray-600 leading-relaxed mb-4
+                        Fundada em 2016, a InovaTech nasceu com o propósito de desmistificar a tecnologia para empresas de todos os portes. O que começou como uma pequena equipe de três desenvolvedores obstinados hoje se transformou em uma tech-house de referência global.
+                    p
+                    p class=text-gray-600 leading-relaxed
+                        Acreditamos que o código é apenas um meio para atingir um fim muito maior o sucesso real, escalável e humano dos nossos parceiros de negócios.
+                    p
+                div
+                div class=grid grid-cols-1 smgrid-cols-3 gap-6
+                    div class=bg-gray-50 p-6 rounded-xl border border-gray-100
+                        i class=fa-solid fa-bullseye text-blue-600 text-2xl mb-3i
+                        h3 class=font-bold text-gray-900 mb-2Missãoh3
+                        p class=text-xs text-gray-500Desenvolver softwares excepcionais que impulsionam o crescimento sustentável de marcas parceiras.p
+                    div
+                    div class=bg-gray-50 p-6 rounded-xl border border-gray-100
+                        i class=fa-solid fa-eye text-blue-600 text-2xl mb-3i
+                        h3 class=font-bold text-gray-900 mb-2Visãoh3
+                        p class=text-xs text-gray-500Ser reconhecida globalmente até 2030 como a empresa líder em inovação em produtos digitais B2B.p
+                    div
+                    div class=bg-gray-50 p-6 rounded-xl border border-gray-100
+                        i class=fa-solid fa-heart text-blue-600 text-2xl mb-3i
+                        h3 class=font-bold text-gray-900 mb-2Valoresh3
+                        p class=text-xs text-gray-500Transparência radical, excelência técnica, foco no cliente e adaptabilidade ágil.p
+                    div
+                div
+            div
+        div
+    section
+
+    !-- DIFERENCIAIS  POR QUE NOS ESCOLHER (OPCIONAL) --
+    section class=py-20 bg-gray-50
+        div class=max-w-7xl mx-auto px-4 smpx-6 lgpx-8 text-center
+            h2 class=text-3xl font-bold text-gray-900 mb-4Por que nos escolherh2
+            p class=text-gray-600 max-w-2xl mx-auto mb-12Entregamos mais do que código, entregamos valor estratégico para o seu ecossistema digital.p
+            
+            div class=grid mdgrid-cols-3 gap-8
+                div class=bg-white p-8 rounded-xl shadow-sm border border-gray-100 text-left
+                    div class=w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center text-blue-600 mb-4 font-bold text-xl01div
+                    h3 class=text-lg font-bold mb-2Metodologia Ágil Realh3
+                    p class=text-gray-600 text-smEntregas em ciclos curtos de 15 dias. Você acompanha e valida a evolução do produto em tempo real.p
+                div
+                div class=bg-white p-8 rounded-xl shadow-sm border border-gray-100 text-left
+                    div class=w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center text-blue-600 mb-4 font-bold text-xl02div
+                    h3 class=text-lg font-bold mb-2Suporte Especializado 247h3
+                    p class=text-gray-600 text-smNada de robôs confusos. Nossa equipe de engenharia está à disposição a qualquer hora para contingências críticas.p
+                div
+                div class=bg-white p-8 rounded-xl shadow-sm border border-gray-100 text-left
+                    div class=w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center text-blue-600 mb-4 font-bold text-xl03div
+                    h3 class=text-lg font-bold mb-2Foco Total em UXUIh3
+                    p class=text-gray-600 text-smNão criamos apenas telas bonitas. Nossos designs são validados sob profunda pesquisa de experiência do usuário.p
+                div
+            div
+        div
+    section
+
+    !-- PRODUTOS  SERVIÇOS --
+    section id=servicos class=py-20 bg-white
+        div class=max-w-7xl mx-auto px-4 smpx-6 lgpx-8 text-center
+            h2 class=text-3xl font-bold text-gray-900 mb-4Nossos Serviçosh2
+            p class=text-gray-600 max-w-2xl mx-auto mb-12Soluções modulares projetadas especificamente para escalar a infraestrutura digital do seu negócio.p
+            
+            div class=grid mdgrid-cols-3 gap-8
+                !-- Card 1 --
+                div class=bg-white border border-gray-200 rounded-2xl p-8 hovershadow-xl hover-translate-y-1 transition duration-300 text-left
+                    div class=text-blue-600 text-3xl mb-4i class=fa-solid fa-codeidiv
+                    h3 class=text-xl font-bold text-gray-900 mb-2Desenvolvimento Webh3
+                    p class=text-gray-600 text-sm mb-4Aplicações corporativas rápidas, seguras e responsivas utilizando os frameworks mais consolidados de mercado.p
+                    a href=#contato class=text-blue-600 font-semibold text-sm inline-flex items-center hoverunderlineSaiba mais i class=fa-solid fa-arrow-right ml-2 text-xsia
+                div
+                !-- Card 2 --
+                div class=bg-white border border-gray-200 rounded-2xl p-8 hovershadow-xl hover-translate-y-1 transition duration-300 text-left
+                    div class=text-blue-600 text-3xl mb-4i class=fa-solid fa-mobile-screen-buttonidiv
+                    h3 class=text-xl font-bold text-gray-900 mb-2Aplicativos Mobileh3
+                    p class=text-gray-600 text-sm mb-4Desenvolvimento nativo e híbrido (iOS e Android) com fluidez, segurança de dados e alto desempenho.p
+                    a href=#contato class=text-blue-600 font-semibold text-sm inline-flex items-center hoverunderlineSaiba mais i class=fa-solid fa-arrow-right ml-2 text-xsia
+                div
+                !-- Card 3 --
+                div class=bg-white border border-gray-200 rounded-2xl p-8 hovershadow-xl hover-translate-y-1 transition duration-300 text-left
+                    div class=text-blue-600 text-3xl mb-4i class=fa-solid fa-cloud-arrow-upidiv
+                    h3 class=text-xl font-bold text-gray-900 mb-2Soluções Cloud & DevOpsh3
+                    p class=text-gray-600 text-sm mb-4Migração, infraestrutura escalável na nuvem e automações de deploy para garantir máxima disponibilidade.p
+                    a href=#contato class=text-blue-600 font-semibold text-sm inline-flex items-center hoverunderlineSaiba mais i class=fa-solid fa-arrow-right ml-2 text-xsia
+                div
+            div
+        div
+    section
+
+    !-- PORTFÓLIO  PROJETOS (OPCIONAL) --
+    section id=portfolio class=py-20 bg-gray-50
+        div class=max-w-7xl mx-auto px-4 smpx-6 lgpx-8 text-center
+            h2 class=text-3xl font-bold text-gray-900 mb-4Casos de Sucessoh2
+            p class=text-gray-600 max-w-2xl mx-auto mb-12Dê uma olhada em alguns dos nossos projetos recentes que ajudaram marcas a mudarem de patamar.p
+            
+            div class=grid mdgrid-cols-2 lggrid-cols-3 gap-8
+                div class=bg-white rounded-xl overflow-hidden shadow-sm border border-gray-200
+                    img src=httpsimages.unsplash.comphoto-1512428559087-560fa5ceab42auto=format&fit=crop&w=600&q=80 alt=App Finanças class=w-full h-48 object-cover
+                    div class=p-6 text-left
+                        span class=text-xs font-bold text-blue-600 uppercaseFintechspan
+                        h3 class=font-bold text-lg mt-1 mb-2App ApexBankh3
+                        p class=text-gray-600 text-smRedução de 40% no tempo de abertura de contas através de inteligência artificial de OCR.p
+                    div
+                div
+                div class=bg-white rounded-xl overflow-hidden shadow-sm border border-gray-200
+                    img src=httpsimages.unsplash.comphoto-1507238691740-187a5b1d37b8auto=format&fit=crop&w=600&q=80 alt=E-commerce class=w-full h-48 object-cover
+                    div class=p-6 text-left
+                        span class=text-xs font-bold text-blue-600 uppercaseE-commercespan
+                        h3 class=font-bold text-lg mt-1 mb-2Marketplace LogiStoreh3
+                        p class=text-gray-600 text-smPlataforma estruturada para aguentar picos massivos de requisições de servidores durante a Black Friday.p
+                    div
+                div
+                div class=bg-white rounded-xl overflow-hidden shadow-sm border border-gray-200
+                    img src=httpsimages.unsplash.comphoto-1551288049-bebda4e38f71auto=format&fit=crop&w=600&q=80 alt=Dashboard class=w-full h-48 object-cover
+                    div class=p-6 text-left
+                        span class=text-xs font-bold text-blue-600 uppercaseSaaSspan
+                        h3 class=font-bold text-lg mt-1 mb-2Plataforma Omnichannelh3
+                        p class=text-gray-600 text-smCentralização completa de fluxos e atendimento ERP para redes de varejo de médio porte.p
+                    div
+                div
+            div
+        div
+    section
+
+    !-- GALERIA DE FOTOS --
+    section id=galeria class=py-20 bg-white
+        div class=max-w-7xl mx-auto px-4 smpx-6 lgpx-8 text-center
+            h2 class=text-3xl font-bold text-gray-900 mb-4Galeria de Fotosh2
+            p class=text-gray-600 max-w-2xl mx-auto mb-12Um olhar interno sobre a nossa cultura corporativa, laboratórios de tecnologia e instalações.p
+            
+            div class=grid grid-cols-2 mdgrid-cols-4 gap-4
+                div class=overflow-hidden rounded-lg
+                    img src=httpsimages.unsplash.comphoto-1497366216548-37526070297cauto=format&fit=crop&w=500&q=80 alt=Escritório class=w-full h-48 object-cover hoverscale-105 transition duration-300 cursor-pointer
+                div
+                div class=overflow-hidden rounded-lg
+                    img src=httpsimages.unsplash.comphoto-1522071820081-009f0129c71cauto=format&fit=crop&w=500&q=80 alt=Reunião de equipe class=w-full h-48 object-cover hoverscale-105 transition duration-300 cursor-pointer
+                div
+                div class=overflow-hidden rounded-lg
+                    img src=httpsimages.unsplash.comphoto-1531482615713-2afd69097998auto=format&fit=crop&w=500&q=80 alt=Desenvolvedores class=w-full h-48 object-cover hoverscale-105 transition duration-300 cursor-pointer
+                div
+                div class=overflow-hidden rounded-lg
+                    img src=httpsimages.unsplash.comphoto-1542744094-3a31f103e35fauto=format&fit=crop&w=500&q=80 alt=Apresentação de métricas class=w-full h-48 object-cover hoverscale-105 transition duration-300 cursor-pointer
+                div
+            div
+        div
+    section
+
+    !-- EQUIPE (OPCIONAL) --
+    section class=py-20 bg-gray-50
+        div class=max-w-7xl mx-auto px-4 smpx-6 lgpx-8 text-center
+            h2 class=text-3xl font-bold text-gray-900 mb-4Quem Faz Acontecerh2
+            p class=text-gray-600 max-w-2xl mx-auto mb-12Conheça os líderes visionários por trás dos nossos projetos mais desafiadores.p
+            
+            div class=grid mdgrid-cols-3 gap-8
+                div class=bg-white p-6 rounded-xl border border-gray-200 shadow-sm text-center
+                    img src=httpsimages.unsplash.comphoto-1534528741775-53994a69daebauto=format&fit=crop&w=300&q=80 alt=CEO class=w-24 h-24 rounded-full mx-auto object-cover mb-4
+                    h3 class=font-bold text-lg text-gray-900Mariana Albuquerqueh3
+                    p class=text-blue-600 text-sm font-medium mb-2CEO & Co-fundadorap
+                    p class=text-gray-500 text-xs px-4Ex-Engenheira de Software do Google, entusiasta de arquitetura de alta performance.p
+                div
+                div class=bg-white p-6 rounded-xl border border-gray-200 shadow-sm text-center
+                    img src=httpsimages.unsplash.comphoto-1507003211169-0a1dd7228f2dauto=format&fit=crop&w=300&q=80 alt=CTO class=w-24 h-24 rounded-full mx-auto object-cover mb-4
+                    h3 class=font-bold text-lg text-gray-900Carlos Eduardoh3
+                    p class=text-blue-600 text-sm font-medium mb-2CTO & Diretor de Techp
+                    p class=text-gray-500 text-xs px-4Especialista em segurança de dados cibernética e arquiteturas modernas baseadas em nuvem.p
+                div
+                div class=bg-white p-6 rounded-xl border border-gray-200 shadow-sm text-center
+                    img src=httpsimages.unsplash.comphoto-1573496359142-b8d87734a5a2auto=format&fit=crop&w=300&q=80 alt=Head of UX class=w-24 h-24 rounded-full mx-auto object-cover mb-4
+                    h3 class=font-bold text-lg text-gray-900Mariah3
+                    p class=text-blue-600 text-sm font-medium mb-2Head de Experiência UXUIp
+                    p class=text-gray-500 text-xs px-4Focada em converter interações complexas em jornadas de uso limpas, eficientes e bonitas.p
+                div
+            div
+        div
+    section
+
+    !-- DEPOIMENTOS (OPCIONAL) --
+    section class=py-20 bg-white
+        div class=max-w-7xl mx-auto px-4 smpx-6 lgpx-8 text-center
+            h2 class=text-3xl font-bold text-gray-900 mb-12O Que Falam de Nósh2
+            
+            div class=grid mdgrid-cols-2 gap-8 max-w-4xl mx-auto
+                div class=bg-gray-50 p-6 rounded-2xl border border-gray-100 text-left relative
+                    p class=text-gray-600 italic text-sm mb-4A migração completa do nosso antigo software legado para a nova infraestrutura construída pela InovaTech salvou nossa operação durante o pico de vendas de Natal. Recomendo muito!p
+                    h4 class=font-bold text-gray-900 text-smPedroh4
+                    span class=text-gray-400 text-xsDiretor de Tecnologia do VarejoFácilspan
+                div
+                div class=bg-gray-50 p-6 rounded-2xl border border-gray-100 text-left relative
+                    p class=text-gray-600 italic text-sm mb-4Nossos usuários simplesmente amaram a usabilidade do novo app mobile. Tivemos um salto absurdo na nota da App Store em menos de duas semanas pós lançamento.p
+                    h4 class=font-bold text-gray-900 text-smVitóriah4
+                    span class=text-gray-400 text-xsProduct Manager da FinPayspan
+                div
+            div
+        div
+    section
+
+    !-- FAQ (PERGUNTAS FREQUENTES) --
+    section id=faq class=py-20 bg-gray-50
+        div class=max-w-3xl mx-auto px-4 smpx-6 lgpx-8
+            h2 class=text-3xl font-bold text-gray-900 text-center mb-4Perguntas Frequentesh2
+            p class=text-gray-600 text-center mb-12Respondemos às principais dúvidas sobre os nossos processos de entrega de projetos.p
+            
+            div class=space-y-4
+                !-- Item FAQ 1 --
+                div class=bg-white border border-gray-200 rounded-lg overflow-hidden
+                    button class=faq-toggle w-full px-6 py-4 text-left font-semibold flex justify-between items-center text-gray-900 hoverbg-gray-50 focusoutline-none
+                        spanQual é o tempo médio de entrega para um sistema sob demandaspan
+                        i class=fa-solid fa-chevron-down text-xs transition-transform duration-300i
+                    button
+                    div class=faq-content hidden px-6 pb-4 text-sm text-gray-600
+                        O tempo varia drasticamente dependendo do escopo do projeto, mas sistemas mínimos viáveis (MVP) costumam levar entre 4 a 8 semanas de desenvolvimento ágil.
+                    div
+                div
+                !-- Item FAQ 2 --
+                div class=bg-white border border-gray-200 rounded-lg overflow-hidden
+                    button class=faq-toggle w-full px-6 py-4 text-left font-semibold flex justify-between items-center text-gray-900 hoverbg-gray-50 focusoutline-none
+                        spanVocês fornecem o código fonte completo após a entregaspan
+                        i class=fa-solid fa-chevron-down text-xs transition-transform duration-300i
+                    button
+                    div class=faq-content hidden px-6 pb-4 text-sm text-gray-600
+                        Sim! Todo o código-fonte desenvolvido pertence 100% ao cliente contratante contratualmente assim que o projeto final for totalmente liquidado.
+                    div
+                div
+            div
+        div
+    section
+
+    !-- BLOG  NOVIDADES (OPCIONAL) --
+    section id=blog class=py-20 bg-white
+        div class=max-w-7xl mx-auto px-4 smpx-6 lgpx-8 text-center
+            h2 class=text-3xl font-bold text-gray-900 mb-4Fique por Dentro do Nosso Blogh2
+            p class=text-gray-600 max-w-2xl mx-auto mb-12Dicas, insights técnicos e análises das principais tendências de inovação.p
+            
+            div class=grid mdgrid-cols-2 gap-8 max-w-4xl mx-auto
+                article class=bg-white rounded-xl overflow-hidden border border-gray-200 shadow-sm text-left
+                    img src=httpsimages.unsplash.comphoto-1526374965328-7f61d4dc18c5auto=format&fit=crop&w=600&q=80 alt=IA Inteligência Artificial class=w-full h-44 object-cover
+                    div class=p-6
+                        span class=text-xs text-blue-600 font-bold uppercaseTecnologiaspan
+                        h3 class=font-bold text-lg mt-1 mb-2Como integrar Inteligência Artificial no ERP da sua empresah3
+                        p class=text-gray-600 text-sm line-clamp-2Entenda os primeiros passos fundamentais e arquiteturais para plugar APIs de modelos de linguagem e automações cognitivas de dados nos fluxos de trabalho antigos do dia a dia.p
+                    div
+                article
+                article class=bg-white rounded-xl overflow-hidden border border-gray-200 shadow-sm text-left
+                    img src=httpsimages.unsplash.comphoto-1555066931-4365d14bab8cauto=format&fit=crop&w=600&q=80 alt=Clean Code class=w-full h-44 object-cover
+                    div class=p-6
+                        span class=text-xs text-blue-600 font-bold uppercaseDevLifespan
+                        h3 class=font-bold text-lg mt-1 mb-2Por que a arquitetura Clean Code salva o orçamento de startupsh3
+                        p class=text-gray-600 text-sm line-clamp-2Manter um código limpo e desacoplado evita que sua equipe gaste 80% do tempo consertando erros legados ao invés de produzir novas funcionalidades de valor de mercado.p
+                    div
+                article
+            div
+        div
+    section
+
+    !-- LOCALIZAÇÃO & CONTATO --
+    section id=contato class=py-20 bg-gray-50 border-t border-gray-200
+        div class=max-w-7xl mx-auto px-4 smpx-6 lgpx-8 grid mdgrid-cols-2 gap-12
+            !-- Formulário --
+            div class=bg-white p-8 rounded-2xl shadow-sm border border-gray-200
+                h2 class=text-2xl font-bold text-gray-900 mb-6Envie uma Mensagemh2
+                form id=contact-form class=space-y-4
+                    div
+                        label class=block text-sm font-medium text-gray-700 mb-1Nome Completolabel
+                        input type=text required class=w-full border border-gray-300 rounded-lg px-4 py-2 focusring-2 focusring-blue-500 focusoutline-none text-sm
+                    div
+                    div
+                        label class=block text-sm font-medium text-gray-700 mb-1E-mail Corporativolabel
+                        input type=email required class=w-full border border-gray-300 rounded-lg px-4 py-2 focusring-2 focusring-blue-500 focusoutline-none text-sm
+                    div
+                    div
+                        label class=block text-sm font-medium text-gray-700 mb-1Mensagemlabel
+                        textarea rows=4 required class=w-full border border-gray-300 rounded-lg px-4 py-2 focusring-2 focusring-blue-500 focusoutline-none text-smtextarea
+                    div
+                    button type=submit class=w-full bg-blue-600 hoverbg-blue-700 text-white font-semibold py-2.5 rounded-lg text-sm transition
+                        Enviar Proposta
+                    button
+                form
+            div
+            
+            !-- Informações e Mapa Incorporado --
+            div class=flex flex-col justify-between space-y-6
+                div
+                    h2 class=text-2xl font-bold text-gray-900 mb-4Onde Estamosh2
+                    p class=text-gray-600 text-sm mb-4i class=fa-solid fa-location-dot text-blue-600 mr-2i R. Manoel da Nóbrega, 1022 - Jardim Primavera, Sorriso - MT, 78891-000p
+                    p class=text-gray-600 text-sm mb-4i class=fa-solid fa-phone text-blue-600 mr-2i +55 (66) 99967-3703p
+                    p class=text-gray-600 text-smi class=fa-solid fa-envelope text-blue-600 mr-2i 66999673703pa@gmail.comp
+                div
+                !-- Mapa Incorporado dinâmico apontando para a região correta de Sorriso - MT --
+                div class=w-full h-64 rounded-2xl overflow-hidden shadow-inner border border-gray-300
+                    iframe src=httpswww.google.commapsembedpb=!1m18!1m12!1m3!1d3909.117260590326!2d-55.7155324!3d-12.5413347!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x93a77f98e6dfd1a1%3A0x6446757659cbdf31!2sR.%20Manoel%20da%20N%C3%B3brega%2C%20Sorriso%20-%20MT%2C%2078891-000!5e0!3m2!1spt-BR!2sbr!4v1716840000000!5m2!1spt-BR!2sbr class=w-full h-full border-0 allowfullscreen= loading=lazyiframe
+                div
+            div
+        div
+    section
+
+    !-- RODAPÉ (FOOTER) --
+    footer class=bg-gray-900 text-gray-400 py-12 border-t border-gray-800
+        div class=max-w-7xl mx-auto px-4 smpx-6 lgpx-8 grid grid-cols-1 mdgrid-cols-3 gap-8 mb-8
+            div
+                span class=text-white text-lg font-bold tracking-tightInovaspan class=text-blue-500Techspanspan
+                p class=text-xs text-gray-500 mt-2Construindo soluções digitais robustas, modernas e elegantes para alavancar negócios com metodologias ágeis de ponta.p
+            div
+            div
+                h4 class=text-white font-semibold text-sm mb-3Links Úteish4
+                div class=grid grid-cols-2 gap-2 text-xs
+                    a href=#home class=hovertext-white transitionHomea
+                    a href=#sobre class=hovertext-white transitionSobre Nósa
+                    a href=#servicos class=hovertext-white transitionServicesa
+                    a href=#portfolio class=hovertext-white transitionPortfólioa
+                div
+            div
+            div
+                h4 class=text-white font-semibold text-sm mb-3Redes Sociaish4
+                div class=flex space-x-4 text-lg
+                    a href=# class=hovertext-blue-500 transitioni class=fa-brands fa-linkedinia
+                    a href=# class=hovertext-blue-400 transitioni class=fa-brands fa-twitteria
+                    a href=# class=hovertext-pink-500 transitioni class=fa-brands fa-instagramia
+                    a href=# class=hovertext-white transitioni class=fa-brands fa-githubia
+                div
+            div
+        div
+        div class=max-w-7xl mx-auto px-4 smpx-6 lgpx-8 border-t border-gray-800 pt-6 text-center text-xs text-gray-500
+            p&copy; 2026 InovaTech Solutions Ltda. Todos os direitos reservados. Desenvolvido para fins acadêmicos.p
+        div
+    footer
+
+    script src=script.jsscript
+body
+html
